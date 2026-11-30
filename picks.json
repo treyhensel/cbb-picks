@@ -1,12 +1,31 @@
 {
- "date": "2026-11-29",
- "updated_utc": "2026-11-30T02:47Z",
- "picks": [],
+ "date": "2026-11-30",
+ "updated_utc": "2026-11-30T09:00Z",
+ "picks": [
+  {
+   "game_id": "401928625",
+   "date": "2026-11-30T00:00:00.000",
+   "tip_utc": "2026-12-01T01:00Z",
+   "neutral": 0,
+   "home": "Missouri State Bears",
+   "away": "Lindenwood Lions",
+   "fav_is_home": true,
+   "provider": "DraftKings",
+   "spread": 7.5,
+   "home_ml": -355.0,
+   "away_ml": 280.0,
+   "kalshi_ticker": "KXNCAAMBGAME-26NOV30LINWMOSU-MOSU",
+   "kalshi_ask": 0.75,
+   "kalshi_dec": 1.3104013104,
+   "kalshi_bid": 0.74,
+   "kalshi_maker_dec": 1.3452305523
+  }
+ ],
  "record_close": {
-  "bets": 12,
-  "w": 9,
+  "bets": 13,
+  "w": 10,
   "l": 3,
-  "units": 0.9308978614010457,
-  "roi": 0.07757482178342047
+  "units": 1.1975645280677123,
+  "roi": 0.09212034831290095
  }
 }
