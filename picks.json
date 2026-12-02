@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated_utc": "2026-12-02T12:53Z",
+ "updated_utc": "2026-12-02T15:00Z",
  "picks": [
   {
    "game_id": "401924780",
@@ -10,10 +10,10 @@
    "home": "Manhattan Jaspers",
    "away": "Saint Peter's Peacocks",
    "fav_is_home": true,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": 4.5,
-   "home_ml": -198.0,
-   "away_ml": 164.0,
+   "home_ml": -180.0,
+   "away_ml": 150.0,
    "kalshi_ticker": "KXNCAAMBGAME-26DEC02SPCMAN-MAN",
    "kalshi_ask": 0.65,
    "kalshi_dec": 1.5016706086,
