@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated_utc": "2026-12-02T09:00Z",
+ "updated_utc": "2026-12-02T12:53Z",
  "picks": [
   {
    "game_id": "401924780",
@@ -10,7 +10,7 @@
    "home": "Manhattan Jaspers",
    "away": "Saint Peter's Peacocks",
    "fav_is_home": true,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": 4.5,
    "home_ml": -198.0,
    "away_ml": 164.0,
