@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated_utc": "2026-12-04T09:00Z",
+ "updated_utc": "2026-12-04T10:43Z",
  "picks": [
   {
    "game_id": "401924765",
@@ -10,7 +10,7 @@
    "home": "Fairfield Stags",
    "away": "Manhattan Jaspers",
    "fav_is_home": true,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": 7.5,
    "home_ml": -360.0,
    "away_ml": 285.0,
