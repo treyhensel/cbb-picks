@@ -1,7 +1,26 @@
 {
- "date": "2026-12-03",
- "updated_utc": "2026-12-03T21:03Z",
- "picks": [],
+ "date": "2026-12-04",
+ "updated_utc": "2026-12-04T09:00Z",
+ "picks": [
+  {
+   "game_id": "401924765",
+   "date": "2026-12-04T00:00:00.000",
+   "tip_utc": "2026-12-05T00:00Z",
+   "neutral": 0,
+   "home": "Fairfield Stags",
+   "away": "Manhattan Jaspers",
+   "fav_is_home": true,
+   "provider": "DraftKings",
+   "spread": 7.5,
+   "home_ml": -360.0,
+   "away_ml": 285.0,
+   "kalshi_ticker": "KXNCAAMBGAME-26DEC04MANFAIR-FAIR",
+   "kalshi_ask": 0.77,
+   "kalshi_dec": 1.2781235102,
+   "kalshi_bid": 0.76,
+   "kalshi_maker_dec": 1.3102862713
+  }
+ ],
  "record_close": {
   "bets": 13,
   "w": 10,
