@@ -1,12 +1,67 @@
 {
- "date": "2026-12-04",
- "updated_utc": "2026-12-05T02:57Z",
- "picks": [],
+ "date": "2026-12-05",
+ "updated_utc": "2026-12-05T09:00Z",
+ "picks": [
+  {
+   "game_id": "401911265",
+   "date": "2026-12-05T00:00:00.000",
+   "tip_utc": "2026-12-05T17:30Z",
+   "neutral": 0,
+   "home": "St. Bonaventure Bonnies",
+   "away": "Florida Atlantic Owls",
+   "fav_is_home": true,
+   "provider": "DraftKings",
+   "spread": 6.5,
+   "home_ml": -285.0,
+   "away_ml": 230.0,
+   "kalshi_ticker": "KXNCAAMBGAME-26DEC05FAUSBON-SBON",
+   "kalshi_ask": 0.73,
+   "kalshi_dec": 1.3444528547,
+   "kalshi_bid": 0.72,
+   "kalshi_maker_dec": 1.382116518
+  },
+  {
+   "game_id": "401921160",
+   "date": "2026-12-05T00:00:00.000",
+   "tip_utc": "2026-12-05T19:00Z",
+   "neutral": 0,
+   "home": "Maryland Eastern Shore Hawks",
+   "away": "North Carolina A&T Aggies",
+   "fav_is_home": false,
+   "provider": "DraftKings",
+   "spread": 5.5,
+   "home_ml": 180.0,
+   "away_ml": -218.0,
+   "kalshi_ticker": "KXNCAAMBGAME-26DEC05NCATUMES-NCAT",
+   "kalshi_ask": 0.67,
+   "kalshi_dec": 1.4588381521,
+   "kalshi_bid": 0.65,
+   "kalshi_maker_dec": 1.5290958265
+  },
+  {
+   "game_id": "401929290",
+   "date": "2026-12-05T00:00:00.000",
+   "tip_utc": "2026-12-06T01:30Z",
+   "neutral": 1,
+   "home": "Howard Bison",
+   "away": "Hampton Pirates",
+   "fav_is_home": true,
+   "provider": "DraftKings",
+   "spread": 7.5,
+   "home_ml": -278.0,
+   "away_ml": 225.0,
+   "kalshi_ticker": "KXNCAAMBGAME-26DEC05HAMPHOW-HOW",
+   "kalshi_ask": 0.73,
+   "kalshi_dec": 1.3444528547,
+   "kalshi_bid": 0.72,
+   "kalshi_maker_dec": 1.382116518
+  }
+ ],
  "record_close": {
-  "bets": 13,
-  "w": 10,
+  "bets": 14,
+  "w": 11,
   "l": 3,
-  "units": 1.1975645280677123,
-  "roi": 0.09212034831290095
+  "units": 1.47534230584549,
+  "roi": 0.10538159327467786
  }
 }
