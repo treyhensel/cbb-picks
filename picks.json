@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated_utc": "2026-12-06T15:00Z",
+ "updated_utc": "2026-12-06T17:35Z",
  "picks": [
   {
    "game_id": "401924766",
@@ -11,14 +11,14 @@
    "away": "Fairfield Stags",
    "fav_is_home": true,
    "provider": "DraftKings",
-   "spread": 7.5,
-   "home_ml": -285.0,
-   "away_ml": 230.0,
+   "spread": 6.5,
+   "home_ml": -270.0,
+   "away_ml": 220.0,
    "kalshi_ticker": "KXNCAAMBGAME-26DEC06FAIRMRMK-MRMK",
-   "kalshi_ask": 0.72,
-   "kalshi_dec": 1.3621899656,
-   "kalshi_bid": 0.71,
-   "kalshi_maker_dec": 1.4013389093
+   "kalshi_ask": 0.7,
+   "kalshi_dec": 1.3991884707,
+   "kalshi_bid": 0.69,
+   "kalshi_maker_dec": 1.4414554664
   },
   {
    "game_id": "401911315",
@@ -30,8 +30,8 @@
    "fav_is_home": false,
    "provider": "DraftKings",
    "spread": 4.5,
-   "home_ml": 150.0,
-   "away_ml": -180.0,
+   "home_ml": 164.0,
+   "away_ml": -198.0,
    "kalshi_ticker": "KXNCAAMBGAME-26DEC06CCSUBRWN-BRWN",
    "kalshi_ask": 0.64,
    "kalshi_dec": 1.5240928599,
