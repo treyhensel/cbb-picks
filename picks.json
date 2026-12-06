@@ -1,44 +1,7 @@
 {
  "date": "2026-12-06",
- "updated_utc": "2026-12-06T17:35Z",
- "picks": [
-  {
-   "game_id": "401924766",
-   "date": "2026-12-06T00:00:00.000",
-   "tip_utc": "2026-12-06T18:00Z",
-   "neutral": 0,
-   "home": "Merrimack Warriors",
-   "away": "Fairfield Stags",
-   "fav_is_home": true,
-   "provider": "DraftKings",
-   "spread": 6.5,
-   "home_ml": -270.0,
-   "away_ml": 220.0,
-   "kalshi_ticker": "KXNCAAMBGAME-26DEC06FAIRMRMK-MRMK",
-   "kalshi_ask": 0.7,
-   "kalshi_dec": 1.3991884707,
-   "kalshi_bid": 0.69,
-   "kalshi_maker_dec": 1.4414554664
-  },
-  {
-   "game_id": "401911315",
-   "date": "2026-12-06T00:00:00.000",
-   "tip_utc": "2026-12-06T20:30Z",
-   "neutral": 1,
-   "home": "Central Connecticut Blue Devils",
-   "away": "Brown Bears",
-   "fav_is_home": false,
-   "provider": "DraftKings",
-   "spread": 4.5,
-   "home_ml": 164.0,
-   "away_ml": -198.0,
-   "kalshi_ticker": "KXNCAAMBGAME-26DEC06CCSUBRWN-BRWN",
-   "kalshi_ask": 0.64,
-   "kalshi_dec": 1.5240928599,
-   "kalshi_bid": 0.63,
-   "kalshi_maker_dec": 1.57708993
-  }
- ],
+ "updated_utc": "2026-12-06T22:15Z",
+ "picks": [],
  "record_close": {
   "bets": 18,
   "w": 14,
