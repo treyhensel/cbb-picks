@@ -1,26 +1,7 @@
 {
  "date": "2026-12-05",
- "updated_utc": "2026-12-05T22:10Z",
- "picks": [
-  {
-   "game_id": "401929290",
-   "date": "2026-12-05T00:00:00.000",
-   "tip_utc": "2026-12-06T01:30Z",
-   "neutral": 1,
-   "home": "Howard Bison",
-   "away": "Hampton Pirates",
-   "fav_is_home": true,
-   "provider": "DraftKings",
-   "spread": 7.5,
-   "home_ml": -340.0,
-   "away_ml": 270.0,
-   "kalshi_ticker": "KXNCAAMBGAME-26DEC05HAMPHOW-HOW",
-   "kalshi_ask": 0.75,
-   "kalshi_dec": 1.3104013104,
-   "kalshi_bid": 0.74,
-   "kalshi_maker_dec": 1.3452305523
-  }
- ],
+ "updated_utc": "2026-12-06T02:29Z",
+ "picks": [],
  "record_close": {
   "bets": 14,
   "w": 11,
