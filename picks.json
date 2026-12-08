@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_utc": "2026-12-08T07:11Z",
+ "updated_utc": "2026-12-08T09:00Z",
  "picks": [
   {
    "game_id": "401924707",
@@ -17,8 +17,8 @@
    "kalshi_ticker": "KXNCAAMBGAME-26DEC08HOFCLMB-CLMB",
    "kalshi_ask": 0.68,
    "kalshi_dec": 1.4383687747,
-   "kalshi_bid": 0.66,
-   "kalshi_maker_dec": 1.5061896865
+   "kalshi_bid": 0.67,
+   "kalshi_maker_dec": 1.4839674017
   }
  ],
  "record_close": {
