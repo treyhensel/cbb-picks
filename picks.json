@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_utc": "2026-12-08T09:00Z",
+ "updated_utc": "2026-12-08T15:00Z",
  "picks": [
   {
    "game_id": "401924707",
@@ -12,8 +12,8 @@
    "fav_is_home": true,
    "provider": "DraftKings",
    "spread": 5.5,
-   "home_ml": -225.0,
-   "away_ml": 185.0,
+   "home_ml": -238.0,
+   "away_ml": 195.0,
    "kalshi_ticker": "KXNCAAMBGAME-26DEC08HOFCLMB-CLMB",
    "kalshi_ask": 0.68,
    "kalshi_dec": 1.4383687747,
