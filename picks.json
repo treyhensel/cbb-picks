@@ -1,26 +1,7 @@
 {
  "date": "2026-12-08",
- "updated_utc": "2026-12-08T21:02Z",
- "picks": [
-  {
-   "game_id": "401924707",
-   "date": "2026-12-08T00:00:00.000",
-   "tip_utc": "2026-12-09T00:00Z",
-   "neutral": 0,
-   "home": "Columbia Lions",
-   "away": "Hofstra Pride",
-   "fav_is_home": true,
-   "provider": "Draft Kings",
-   "spread": 4.5,
-   "home_ml": -218.0,
-   "away_ml": 180.0,
-   "kalshi_ticker": "KXNCAAMBGAME-26DEC08HOFCLMB-CLMB",
-   "kalshi_ask": 0.67,
-   "kalshi_dec": 1.4588381521,
-   "kalshi_bid": 0.66,
-   "kalshi_maker_dec": 1.5061896865
-  }
- ],
+ "updated_utc": "2026-12-09T01:11Z",
+ "picks": [],
  "record_close": {
   "bets": 20,
   "w": 15,
