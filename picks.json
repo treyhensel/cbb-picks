@@ -1,7 +1,26 @@
 {
- "date": "2026-12-09",
- "updated_utc": "2026-12-09T23:48Z",
- "picks": [],
+ "date": "2026-12-10",
+ "updated_utc": "2026-12-10T05:29Z",
+ "picks": [
+  {
+   "game_id": "401920697",
+   "date": "2026-12-10T00:00:00.000",
+   "tip_utc": "2026-12-11T00:00Z",
+   "neutral": 0,
+   "home": "Merrimack Warriors",
+   "away": "Vermont Catamounts",
+   "fav_is_home": true,
+   "provider": "DraftKings",
+   "spread": 4.5,
+   "home_ml": -189.0,
+   "away_ml": 156.0,
+   "kalshi_ticker": "KXNCAAMBGAME-26DEC10UVMMRMK-MRMK",
+   "kalshi_ask": 0.64,
+   "kalshi_dec": 1.5240928599,
+   "kalshi_bid": 0.63,
+   "kalshi_maker_dec": 1.57708993
+  }
+ ],
  "record_close": {
   "bets": 21,
   "w": 15,
