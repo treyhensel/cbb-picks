@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated_utc": "2026-12-10T09:00Z",
+ "updated_utc": "2026-12-10T09:49Z",
  "picks": [
   {
    "game_id": "401920697",
@@ -10,7 +10,7 @@
    "home": "Merrimack Warriors",
    "away": "Vermont Catamounts",
    "fav_is_home": true,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": 4.5,
    "home_ml": -189.0,
    "away_ml": 156.0,
