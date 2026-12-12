@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated_utc": "2026-12-12T11:16Z",
+ "updated_utc": "2026-12-12T15:00Z",
  "picks": [
   {
    "game_id": "401928627",
@@ -11,14 +11,14 @@
    "away": "Missouri State Bears",
    "fav_is_home": true,
    "provider": "DraftKings",
-   "spread": 7.5,
-   "home_ml": -356.0,
-   "away_ml": 283.0,
+   "spread": 6.5,
+   "home_ml": -287.0,
+   "away_ml": 231.0,
    "kalshi_ticker": "KXNCAAMBGAME-26DEC12MOSUTARL-TARL",
-   "kalshi_ask": 0.75,
-   "kalshi_dec": 1.3104013104,
-   "kalshi_bid": 0.74,
-   "kalshi_maker_dec": 1.3452305523
+   "kalshi_ask": 0.73,
+   "kalshi_dec": 1.3444528547,
+   "kalshi_bid": 0.72,
+   "kalshi_maker_dec": 1.382116518
   },
   {
    "game_id": "401926871",
@@ -33,8 +33,8 @@
    "home_ml": 196.0,
    "away_ml": -241.0,
    "kalshi_ticker": "KXNCAAMBGAME-26DEC12UICMILW-UIC",
-   "kalshi_ask": 0.69,
-   "kalshi_dec": 1.4184940416,
+   "kalshi_ask": 0.7,
+   "kalshi_dec": 1.3991884707,
    "kalshi_bid": 0.68,
    "kalshi_maker_dec": 1.462398802
   }
