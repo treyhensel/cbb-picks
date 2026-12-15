@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated_utc": "2026-12-15T15:00Z",
+ "updated_utc": "2026-12-15T15:31Z",
  "picks": [
   {
    "game_id": "401920909",
@@ -10,7 +10,7 @@
    "home": "Duquesne Dukes",
    "away": "Delaware Blue Hens",
    "fav_is_home": true,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": 7.5,
    "home_ml": -357.0,
    "away_ml": 284.0,
@@ -28,7 +28,7 @@
    "home": "Little Rock Trojans",
    "away": "Milwaukee Panthers",
    "fav_is_home": true,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": 4.5,
    "home_ml": -193.0,
    "away_ml": 158.0,
