@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated_utc": "2026-12-19T14:50Z",
+ "updated_utc": "2026-12-19T15:00Z",
  "picks": [
   {
    "game_id": "401917957",
@@ -10,7 +10,7 @@
    "home": "Austin Peay Governors",
    "away": "Bellarmine Knights",
    "fav_is_home": true,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": 6.5,
    "home_ml": -283.0,
    "away_ml": 229.0,
@@ -28,7 +28,7 @@
    "home": "George Mason Patriots",
    "away": "Towson Tigers",
    "fav_is_home": true,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": 5.5,
    "home_ml": -251.0,
    "away_ml": 204.0,
