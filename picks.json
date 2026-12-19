@@ -1,44 +1,7 @@
 {
  "date": "2026-12-19",
- "updated_utc": "2026-12-19T19:00Z",
- "picks": [
-  {
-   "game_id": "401917957",
-   "date": "2026-12-19T00:00:00.000",
-   "tip_utc": "2026-12-19T20:00Z",
-   "neutral": 0,
-   "home": "Austin Peay Governors",
-   "away": "Bellarmine Knights",
-   "fav_is_home": true,
-   "provider": "DraftKings",
-   "spread": 5.5,
-   "home_ml": -256.0,
-   "away_ml": 208.0,
-   "kalshi_ticker": "KXNCAAMBGAME-26DEC19BELLPEAY-PEAY",
-   "kalshi_ask": 0.69,
-   "kalshi_dec": 1.4184940416,
-   "kalshi_bid": 0.68,
-   "kalshi_maker_dec": 1.462398802
-  },
-  {
-   "game_id": "401920081",
-   "date": "2026-12-19T00:00:00.000",
-   "tip_utc": "2026-12-19T20:30Z",
-   "neutral": 1,
-   "home": "George Mason Patriots",
-   "away": "Towson Tigers",
-   "fav_is_home": true,
-   "provider": "DraftKings",
-   "spread": 5.5,
-   "home_ml": -251.0,
-   "away_ml": 204.0,
-   "kalshi_ticker": "KXNCAAMBGAME-26DEC19TOWSGMU-GMU",
-   "kalshi_ask": 0.7,
-   "kalshi_dec": 1.3991884707,
-   "kalshi_bid": 0.69,
-   "kalshi_maker_dec": 1.4414554664
-  }
- ],
+ "updated_utc": "2026-12-19T23:56Z",
+ "picks": [],
  "record_close": {
   "bets": 24,
   "w": 17,
