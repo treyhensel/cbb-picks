@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated_utc": "2026-12-19T15:00Z",
+ "updated_utc": "2026-12-19T19:00Z",
  "picks": [
   {
    "game_id": "401917957",
@@ -11,14 +11,14 @@
    "away": "Bellarmine Knights",
    "fav_is_home": true,
    "provider": "DraftKings",
-   "spread": 6.5,
-   "home_ml": -283.0,
-   "away_ml": 229.0,
+   "spread": 5.5,
+   "home_ml": -256.0,
+   "away_ml": 208.0,
    "kalshi_ticker": "KXNCAAMBGAME-26DEC19BELLPEAY-PEAY",
-   "kalshi_ask": 0.72,
-   "kalshi_dec": 1.3621899656,
-   "kalshi_bid": 0.71,
-   "kalshi_maker_dec": 1.4013389093
+   "kalshi_ask": 0.69,
+   "kalshi_dec": 1.4184940416,
+   "kalshi_bid": 0.68,
+   "kalshi_maker_dec": 1.462398802
   },
   {
    "game_id": "401920081",
