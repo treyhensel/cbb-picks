@@ -1,26 +1,7 @@
 {
  "date": "2026-12-29",
- "updated_utc": "2026-12-29T15:00Z",
- "picks": [
-  {
-   "game_id": "401925082",
-   "date": "2026-12-29T00:00:00.000",
-   "tip_utc": "2026-12-30T00:30Z",
-   "neutral": 0,
-   "home": "Stephen F. Austin Lumberjacks",
-   "away": "Northwestern State Demons",
-   "fav_is_home": true,
-   "provider": "Draft Kings",
-   "spread": 6.5,
-   "home_ml": -297.0,
-   "away_ml": 239.0,
-   "kalshi_ticker": "KXNCAAMBGAME-26DEC29NWSTSFA-SFA",
-   "kalshi_ask": 0.75,
-   "kalshi_dec": 1.3104013104,
-   "kalshi_bid": 0.74,
-   "kalshi_maker_dec": 1.3452305523
-  }
- ],
+ "updated_utc": "2026-12-29T16:53Z",
+ "picks": [],
  "record_close": {
   "bets": 27,
   "w": 19,
