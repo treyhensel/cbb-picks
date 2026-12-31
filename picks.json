@@ -1,12 +1,31 @@
 {
- "date": "2026-12-30",
- "updated_utc": "2026-12-31T01:47Z",
- "picks": [],
+ "date": "2026-12-31",
+ "updated_utc": "2026-12-31T09:00Z",
+ "picks": [
+  {
+   "game_id": "401911547",
+   "date": "2026-12-31T00:00:00.000",
+   "tip_utc": "2026-12-31T21:30Z",
+   "neutral": 0,
+   "home": "Eastern Illinois Panthers",
+   "away": "Southeast Missouri State Redhawks",
+   "fav_is_home": false,
+   "provider": "Draft Kings",
+   "spread": 4.5,
+   "home_ml": 150.0,
+   "away_ml": -182.0,
+   "kalshi_ticker": "KXNCAAMBGAME-26DEC31SEMOEIU-SEMO",
+   "kalshi_ask": 0.65,
+   "kalshi_dec": 1.5016706086,
+   "kalshi_bid": 0.6,
+   "kalshi_maker_dec": 1.655081099
+  }
+ ],
  "record_close": {
-  "bets": 27,
-  "w": 19,
+  "bets": 28,
+  "w": 20,
   "l": 8,
-  "units": -0.37528308470741045,
-  "roi": -0.013899373507681868
+  "units": 0.15103270476627362,
+  "roi": 0.005394025170224058
  }
 }
